@@ -1,0 +1,2 @@
+# stone.base
+base
